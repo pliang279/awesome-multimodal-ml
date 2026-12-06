@@ -1112,3 +1112,5 @@ Multimodal workshops @ ECCV 2020: [EVAL](https://askforalfred.com/EVAL/), [CAMP]
 [Virginia Tech CS 6501-004, Vision & Language](http://www.cs.virginia.edu/~vicente/vislang/)
 
 [Machine Learning Career: A Comprehensive Guide](https://www.scaler.com/blog/machine-learning-career/)
+
+[arxiv-preprints-research-mcp](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Open-source MCP server for searching arXiv preprints, abstracts, authors, and citation metadata.
